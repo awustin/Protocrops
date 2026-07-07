@@ -1,0 +1,10 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Project/Features/Blueprints/UI/Common/BlueprintStyles.uss?fileID=7433441132597879392&amp;guid=3c40c5c1c857843568dc4df1d79ac19e&amp;type=3#BlueprintStyles"/>
+    <ui:VisualElement name="BlueprintContainer" class="blueprint-container">
+        <ui:VisualElement name="Header" class="blueprint-header" style="font-size: 20px; -unity-font-style: bold;">
+            <ui:Label text="Blueprint" data-source-path="" name="Title" class="blueprint-header__title"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="Body" class="blueprint"/>
+        <ui:VisualElement name="Footer" class="blueprint-footer"/>
+    </ui:VisualElement>
+</ui:UXML>

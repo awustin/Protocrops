@@ -1,0 +1,5 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Project/UI/CargoScreen/Blueprints/Common/BlueprintStyles.uss?fileID=7433441132597879392&amp;guid=3c40c5c1c857843568dc4df1d79ac19e&amp;type=3#BlueprintStyles"/>
+    <BlueprintPart name="scraps" part-id="scraps"/>
+    <BlueprintPart name="geopolymer" part-id="geopolymer"/>
+</ui:UXML>

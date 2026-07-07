@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 634699450bc2c4929a5cb7768f709663, type: 3}
+  m_Name: Geopolymer
+  m_EditorClassIdentifier: Core::GameItemData
+  _name: geopolymer
+  _displayName: Geopolymer
+  _type: 2
+  _prefabPath: 
+  _partBlueprint: {fileID: 11400000, guid: b0a18d2033ff149a389e1aa66d3df034, type: 2}
+  _moduleBlueprint: {fileID: 0}
+  _requirements:
+  - Item: {fileID: 11400000, guid: 089903492db8246d4989b305366007e4, type: 2}
+    Amount: 1
+  - Item: {fileID: 11400000, guid: 7fdaf0acc043d4a1380781e5d3f27bb7, type: 2}
+    Amount: 1

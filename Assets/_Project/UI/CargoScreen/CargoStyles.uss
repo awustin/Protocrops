@@ -1,0 +1,38 @@
+:root {
+}
+
+.cargo-view {
+    align-self: center;
+    top: 10%;
+    background-color: rgba(255, 255, 255, 0.298);
+}
+
+.cargo-view__title {
+    font-size: 20px;
+    -unity-font-style: bold-and-italic;
+    -unity-text-align: middle-left;
+    padding-right: 0;
+    padding-left: 15px;
+}
+
+.cargo-view__section-container {
+    width: 512px;
+    height: 512px;
+    align-items: stretch;
+}
+
+.cargo-view__section__list {
+    font-size: 18px;
+    -unity-font-style: normal;
+}
+
+.cargo-view__section {
+    flex-grow: 1;
+    flex-basis: 0;
+    flex-shrink: 0;
+}
+
+.part--not-affordable {
+    -unity-background-image-tint-color: rgb(140, 140, 140);
+    color: rgba(27, 27, 27, 0.502);
+}
