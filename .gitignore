@@ -133,3 +133,10 @@ Dist/
 *.slnx
 Assets/Real Stars Skybox/
 Assets/Real Stars Skybox.meta
+
+## Light data - Bake locally
+Lightmap*.[png|exr]*
+ReflectionProbe*.[png|exr]*
+## Models - Share this externally
+Assets/Models/
+*.blend*

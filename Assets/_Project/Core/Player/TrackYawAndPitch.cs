@@ -16,8 +16,8 @@ public class TrackYawAndPitch : MonoBehaviour
         _screenOrigin = new(xOrigin, yOrigin);
 
         // For a controlled rotation
-        _yYaw = (float)720 / Screen.width;
-        _xPitch = (float)(90 * .9f) / Screen.height;
+        _yYaw = (float)(360 * 3f) / Screen.width;
+        _xPitch = (float)(180 * 1f) / Screen.height;
     }
 
     private void OnEnable()

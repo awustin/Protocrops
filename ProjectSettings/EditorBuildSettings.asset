@@ -12,7 +12,7 @@ EditorBuildSettings:
     path: Assets/_Project/Scenes/LoadMenu.unity
     guid: 3d07fc177508744639a98f8724847275
   - enabled: 1
-    path: Assets/_Project/Scenes/Level.unity
+    path: Assets/_Project/Scenes/Level/Level.unity
     guid: 8704b68de703d4b88aec0ac23ddfdaf7
   - enabled: 1
     path: Assets/_Project/Scenes/UI.unity
